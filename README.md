@@ -2,7 +2,7 @@
 
 Code, leakage tests and run outputs for a leakage-controlled comparison of a 3-D convolutional network (CNN) and tree ensembles for one-step prediction of pressure and saturation increments in black-oil reservoir models (SPE9 and Norne).
 
-Paper: *Leakage-controlled evaluation of 3-D CNN and tree-based proxies for one-step reservoir dynamics* (title as submitted; see the article for the final version).
+Paper: *Leakage-controlled benchmarking of 3-D CNN and tree-ensemble proxies for one-step reservoir dynamics* (title as submitted; see the article for the final version).
 Archived release: Zenodo DOI `10.5281/zenodo.XXXXXXX` (to be filled in after the first release).
 
 ## What this repository contains
