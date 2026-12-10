@@ -1,0 +1,70 @@
+{
+  "config": {
+    "data_dir": "C:\\Users\\Zahara\\Documents\\Zoom\\reservoir_ai_project\\data",
+    "npz_names": [
+      "spe9_dynamic_dataset.npz"
+    ],
+    "out_dir": "C:\\Users\\Zahara\\Documents\\Zoom\\reservoir_ai_project\\outputs_st_seed46",
+    "toy": false,
+    "toy_inactive": false,
+    "patch": 5,
+    "n_folds": 5,
+    "val_width": 2,
+    "buf": 0,
+    "train_cap": 0,
+    "cap_mode": "random",
+    "protocols": [
+      "spatial_temporal"
+    ],
+    "t_cut_frac": 0.7,
+    "seed": 46,
+    "n_ens": 3,
+    "epochs": 25,
+    "patience": 5,
+    "batch_size": 128,
+    "epoch_samples": 8000,
+    "lr": 0.0005,
+    "weight_decay": 0.001,
+    "dropout": 0.15,
+    "width": 8,
+    "max_val": 2000,
+    "baseline_max_train": 15000,
+    "enforce_sum": true,
+    "tta": false,
+    "loss": "mse",
+    "active_w": 0.0,
+    "n_hist": 2,
+    "sparsity": [
+      0.0
+    ],
+    "train_drop_max": 0.4,
+    "ablations": [
+      "resid"
+    ],
+    "alpha": 0.1,
+    "n_boot": 1000,
+    "ref": "time_layer_mean",
+    "main": "cnn_resid",
+    "test_max": 20000,
+    "rollout_horizon": 0,
+    "rollout_starts": 3,
+    "resume": true,
+    "threads": 0,
+    "skip_cnn": false,
+    "quick": false,
+    "fast": true,
+    "medium": false,
+    "tree_resid": true,
+    "baseline_reps": 1,
+    "tune_cnn": false,
+    "full": false,
+    "sub_per_scen": 0,
+    "loso_folds": 0
+  },
+  "env": {
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.2.3",
+    "torch": "2.9.1+cpu"
+  }
+}
